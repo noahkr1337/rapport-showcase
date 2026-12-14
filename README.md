@@ -12,7 +12,11 @@ Buchhaltung (Lexware Office, sevDesk oder easybill).
 
 ## 🎬 Demo-Video
 
-<!-- VIDEO: Datei hier per Drag & Drop im GitHub-Editor einfügen -->
+<!-- VIDEO:
+
+https://github.com/user-attachments/assets/1282d2ed-3ec9-4638-a6b9-376132fcf169
+
+ Datei hier per Drag & Drop im GitHub-Editor einfügen -->
 
 ## Auf einen Blick
 
