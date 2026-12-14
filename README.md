@@ -12,15 +12,7 @@ Buchhaltung (Lexware Office, sevDesk oder easybill).
 
 ## 🎬 Demo-Video
 
-<!-- VIDEO:
-
-
-
 https://github.com/user-attachments/assets/f1187ffb-7f91-4749-b06f-47e4204701c3
-
-
-
-
 
 ## Auf einen Blick
 
